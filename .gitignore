@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+data/
+outputs/
+checkpoints/
+wandb/
+*.mp4
+MUJOCO_LOG.TXT
