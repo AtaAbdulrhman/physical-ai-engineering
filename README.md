@@ -22,7 +22,7 @@ AI is leaving the screen. Robots that **see, understand an instruction, and act*
 | Week | Topic | You'll build | Status |
 |---|---|---|---|
 | [1](week1) | **Robot basics in simulation** | A pick-and-place arm from scratch: kinematics, IK, PD control, a scripted expert | ✅ ready |
-| [2](week2) | **Robot data** | Your own LeRobot dataset from simulated demos; explore real datasets on the Hub | 🔜 |
+| [2](week2) | **Robot data** | Your own LeRobot dataset from simulated demos; explore real datasets on the Hub | ✅ ready |
 | [3](week3) | **Imitation learning** | Behavior cloning from scratch, then ACT and Diffusion Policy | 🔜 |
 | [4](week4) | **Vision-language-action models** | Run pretrained π0.5 and SmolVLA in a simulation benchmark | 🔜 |
 | [5](week5) | **Fine-tuning π0.5** | Fine-tune a VLA on your own task and measure it honestly | 🔜 |

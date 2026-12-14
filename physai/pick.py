@@ -89,3 +89,8 @@ def reset(model, data, rng=None, cube_xy=None):
 def success(model, data, bowl_xy=BOWL):
     cube = data.body("cube").xpos
     return bool(np.linalg.norm(cube[:2] - bowl_xy) < 0.05 and cube[2] < 0.03)
+
+
+def move_bowl(model, bowl_xy):
+    """Move the green target area (it is drawn only, so we just move the geom)."""
+    model.geom("bowl").pos[:2] = bowl_xy

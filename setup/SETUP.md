@@ -32,7 +32,8 @@ git clone https://github.com/AtaAbdulrhman/physical-ai-engineering.git
 cd physical-ai-engineering
 
 # 3. create the environment and install everything (Python 3.12 is downloaded if needed)
-uv sync
+uv sync                      # week 1
+uv sync --extra learning     # week 2 onwards: adds LeRobot + PyTorch (a bigger download)
 
 # 4. check that everything works
 uv run python setup/diagnostics.py
@@ -50,7 +51,8 @@ git clone https://github.com/AtaAbdulrhman/physical-ai-engineering.git
 cd physical-ai-engineering
 python3.12 -m venv .venv
 source .venv/bin/activate          # Windows: .venv\Scripts\activate
-pip install -e .
+pip install -e .               # week 1
+pip install -e ".[learning]"  # week 2 onwards: adds LeRobot + PyTorch
 python setup/diagnostics.py
 jupyter lab
 ```

@@ -19,8 +19,8 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-# Weeks 2-5 add the LeRobot stack (installed when we get there)
-learning = ["lerobot>=0.7"]
+# Week 2 on: the LeRobot stack (datasets, policies). Install with: uv sync --extra learning
+learning = ["lerobot[dataset]==0.7.0"]
 
 [tool.setuptools]
 packages = ["physai"]
