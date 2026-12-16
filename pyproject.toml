@@ -20,7 +20,7 @@ dependencies = [
 
 [project.optional-dependencies]
 # Week 2 on: the LeRobot stack (datasets, policies). Install with: uv sync --extra learning
-learning = ["lerobot[dataset]==0.7.0"]
+learning = ["lerobot[dataset,training]==0.7.0"]
 
 [tool.setuptools]
 packages = ["physai"]

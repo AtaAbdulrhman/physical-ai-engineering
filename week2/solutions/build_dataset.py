@@ -13,7 +13,7 @@ import numpy as np  # noqa: E402
 from physai.data import random_scene, record_episode, save_lerobot  # noqa: E402
 
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 50
-ROOT = Path("data/pick_cube_v1")
+ROOT = physai.DATA_DIR / "pick_cube_v1"
 
 
 def is_clean(ep, median_len):
